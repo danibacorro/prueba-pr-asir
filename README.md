@@ -34,11 +34,9 @@ Realiza el pull request (con un mensaje de commit significativo) y espera a que 
 
 * [mgo](files/mgo.md)
 
+* [jbm](files/jbm.md)
+
 * [jjg](files/jjg.md)
-
-* [adlvc](files/adlvc.md)
-
-* [adlvc](files/adlvc.md)
 
 * [jmod](files/jmod.md)
 
@@ -48,3 +46,12 @@ Realiza el pull request (con un mensaje de commit significativo) y espera a que 
 
 * [arg](files/arg.md)
 
+* [epm](files/epm.md)
+
+* [JMSA](/files/jmsa.md)
+
+* [srg](files/srg.md)
+
+* [pop](files/pop.md) 
+
+* [jfj](files/jfj.md)
